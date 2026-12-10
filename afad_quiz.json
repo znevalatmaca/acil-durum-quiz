@@ -1,0 +1,242 @@
+[
+  {
+    "kategori": "Deprem",
+    "soru": "Deprem anında bina içindeyseniz güvenli bir nesnenin yanında hangi temel hareketi yapmalısınız?",
+    "siklar": [
+      "A) Balkona veya pencere kenarına koşmak",
+      "B) Çök - Kapan - Tutun hareketini yapmak",
+      "C) Asansöre binerek hızla binayı terk etmek"
+    ],
+    "dogru": "B"
+  },
+  {
+    "kategori": "Deprem",
+    "soru": "Deprem sarsıntısı durduktan sonra binayı tahliye ederken hangisi doğrudur?",
+    "siklar": [
+      "A) Gaz ve elektrik vanalarını kapatıp merdivenleri kullanmak",
+      "B) Aydınlatma için kibrit veya çakmak yakmak",
+      "C) Eşyaları toplamak için odalara geri dönmek"
+    ],
+    "dogru": "A"
+  },
+  {
+    "kategori": "Deprem",
+    "soru": "Afet ve Acil Durum Çantası'nda aşağıdakilerden hangisinin bulunması gerekir?",
+    "siklar": [
+      "A) Kırılabilir cam süs eşyaları",
+      "B) Su, bozulmayan gıda, ilk yardım çantası ve düdük",
+      "C) Ağır kitap ve ansiklopediler"
+    ],
+    "dogru": "B"
+  },
+  {
+    "kategori": "Deprem",
+    "soru": "Deprem sonrasında bina dışına çıktığınızda ilk olarak nereye gitmelisiniz?",
+    "siklar": [
+      "A) Yüksek binaların ve elektrik direklerinin dibine",
+      "B) Kapalı otopark ve alt geçitlere",
+      "C) Önceden belirlenen Afet ve Acil Durum Toplanma Alanı'na"
+    ],
+    "dogru": "C"
+  },
+  {
+    "kategori": "Deprem",
+    "soru": "Deprem sırasında araç kullanıyorsanız ve güvenli açık bir alandaysanız ne yapmalısınız?",
+    "siklar": [
+      "A) Yolu kapatmayacak şekilde sağa çekip durmak ve sarsıntı bitene kadar araç içinde kalmak",
+      "B) Köprü veya üst geçit altına sığınmak",
+      "C) Hızı artırarak en yakın binanın otoparkına girmek"
+    ],
+    "dogru": "A"
+  },
+  {
+    "kategori": "Deprem",
+    "soru": "Deprem sonrası iletişim hatlarının kilitlenmemesi için AFAD'ın önerdiği doğru iletişim şekli nedir?",
+    "siklar": [
+      "A) Uzun süreli sesli aramalar yapmak",
+      "B) Kısa mesaj (SMS) ve internet tabanlı mesajlaşma uygulamalarını kullanmak",
+      "C) Sürekli aynı numarayı peş peşe aramak"
+    ],
+    "dogru": "B"
+  },
+  {
+    "kategori": "Deprem",
+    "soru": "Enkaz altında kalma durumunda enerjinizi korumak ve yerinizi belli etmek için ne yapmalısınız?",
+    "siklar": [
+      "A) Sürekli bağırarak nefes tüketmek",
+      "B) Kibrit yakıp etrafı kontrol etmek",
+      "C) Düdük çalmak veya boru/duvar gibi sert yüzeylere ritmik vurmak"
+    ],
+    "dogru": "C"
+  },
+  {
+    "kategori": "Yangın",
+    "soru": "Yangın sırasında ortamda yoğun duman varsa çıkışa doğru nasıl ilerlemelisiniz?",
+    "siklar": [
+      "A) Yere yakın eğilerek veya sürünerek, ağız ve burnu ıslak bezle kapatarak",
+      "B) Dik durup koşarak",
+      "C) Dumanın dağılması için tüm pencereleri sonuna kadar açarak"
+    ],
+    "dogru": "A"
+  },
+  {
+    "kategori": "Yangın",
+    "soru": "Kapalı bir odadayken kapı koluna dokunduğunuzda sıcaksa ne yapmalısınız?",
+    "siklar": [
+      "A) Kapıyı hızla açıp koridora çıkmak",
+      "B) Kapıyı açmamak, kapı aralıklarını ıslak bezle kapatıp pencereden yardım istemek",
+      "C) Kapının kilidini kırıp dışarı fırlamak"
+    ],
+    "dogru": "B"
+  },
+  {
+    "kategori": "Yangın",
+    "soru": "Giysileriniz alev alırsa uygulamanız gereken temel kural nedir?",
+    "siklar": [
+      "A) Panikle açık alana doğru koşmak",
+      "B) Dur - Yat - Yuvarlan hareketini yapmak",
+      "C) Ayakta durup ellerle ateşi yelpazelemek"
+    ],
+    "dogru": "B"
+  },
+  {
+    "kategori": "Yangın",
+    "soru": "Elektrik kaynaklı bir yangına kesinlikle ne ile müdahale edilmemelidir?",
+    "siklar": [
+      "A) Kuru kimyevi tozlu yangın söndürücü ile",
+      "B) Karbondioksitli söndürücü ile",
+      "C) Su ile"
+    ],
+    "dogru": "C"
+  },
+  {
+    "kategori": "İlk Yardım",
+    "soru": "Acil bir yaralanma veya kaza durumunda ilk yardımcı olarak ilk adımınız ne olmalıdır?",
+    "siklar": [
+      "A) Yaralıyı hemen ayağa kaldırıp yürütmek",
+      "B) Kendi ve çevre güvenliğini sağlayıp 112 Acil Çağrı Merkezi'ni aramak",
+      "C) Yaralıya hemen su veya yiyecek vermek"
+    ],
+    "dogru": "B"
+  },
+  {
+    "kategori": "İlk Yardım",
+    "soru": "Durdurulamayan dış kanamalarda ilk uygulanması gereken temel müdahale nedir?",
+    "siklar": [
+      "A) Kanayan bölgeye temiz bir bezle doğrudan ve sabit baskı uygulamak",
+      "B) Yaranın üzerine kolonya veya tentürdiyot dökmek",
+      "C) Yaralıyı sarsarak uyandırmaya çalışmak"
+    ],
+    "dogru": "A"
+  },
+  {
+    "kategori": "İlk Yardım",
+    "soru": "Bilinci kapalı fakat solunumu normal olan bir kişiye hangi pozisyon verilir?",
+    "siklar": [
+      "A) Sırtüstü düz yatış pozisyonu",
+      "B) Koma (yan yatış) pozisyonu",
+      "C) Dik oturuş pozisyonu"
+    ],
+    "dogru": "B"
+  },
+  {
+    "kategori": "İlk Yardım",
+    "soru": "Hafif yanıklarda ilk müdahale olarak ne yapılmalıdır?",
+    "siklar": [
+      "A) Yanık bölgeye diş macunu veya yoğurt sürmek",
+      "B) Yanık bölgeyi en az 15-20 dakika soğuk/ılık akan su altında tutmak",
+      "C) Oluşan su kabarcıklarını patlatmak"
+    ],
+    "dogru": "B"
+  },
+  {
+    "kategori": "İlk Yardım",
+    "soru": "Tam tıkanma yaşayan (nefes alamayan, konuşamayan, ellerini boynuna götüren) bilinci açık kişiye ne uygulanır?",
+    "siklar": [
+      "A) Heimlich manevrası (karına bası uygulama)",
+      "B) Hemen su içirme",
+      "C) Sırtüstü yatırıp ayaklarını kaldırma"
+    ],
+    "dogru": "A"
+  },
+  {
+    "kategori": "Sel ve Taşkın",
+    "soru": "Sel veya su baskını uyarısı yapıldığında hangi davranış doğrudur?",
+    "siklar": [
+      "A) Sel suyunun içinden yürüyerek veya araçla geçmeye çalışmak",
+      "B) Bodrum ve zemin katlardan çıkıp yüksek ve güvenli bölgelere yönelmek",
+      "C) Dere yataklarına yakın noktalarda beklemek"
+    ],
+    "dogru": "B"
+  },
+  {
+    "kategori": "Sel ve Taşkın",
+    "soru": "Sel sırasında aracınız su içinde kalır ve su yükselmeye başlarsa ne yapmalısınız?",
+    "siklar": [
+      "A) Aracı terk edip yüksek bir noktaya çıkmak",
+      "B) Camları kapatıp suyun çekilmesini araç içinde beklemek",
+      "C) Motoru zorlayarak derin suya doğru sürmek"
+    ],
+    "dogru": "A"
+  },
+  {
+    "kategori": "Heyelan ve Çığ",
+    "soru": "Heyelan (toprak kayması) riski bulunan bir bölgede bina içindeyseniz ve kaçış imkanınız yoksa ne yapmalısınız?",
+    "siklar": [
+      "A) Alt katlara inip dış kapının önünde beklemek",
+      "B) Üst katlara çıkıp sağlam bir eşya altında Çök - Kapan - Tutun yapmak",
+      "C) Pencereden atlamaya çalışmak"
+    ],
+    "dogru": "B"
+  },
+  {
+    "kategori": "Heyelan ve Çığ",
+    "soru": "Çığ tehlikesi olan dik yamaçlarda hangi davranış risk oluşturur?",
+    "siklar": [
+      "A) Yüksek sesle bağırmak veya kar örtüsünü sarsacak hareketler yapmak",
+      "B) İşaretli ve güvenli rotaları takip etmek",
+      "C) Hava ve çığ uyarı raporlarını kontrol etmek"
+    ],
+    "dogru": "A"
+  },
+  {
+    "kategori": "Kimyasal ve Gaz",
+    "soru": "Evde doğalgaz veya tüp gaz kokusu aldığınızda kesinlikle yapmamanız gereken şey nedir?",
+    "siklar": [
+      "A) Kapı ve pencereleri açmak",
+      "B) Elektrik düğmelerine basmak veya çakmak yakmak",
+      "C) Gaz vanasını kapatıp dışarı çıkmak"
+    ],
+    "dogru": "B"
+  },
+  {
+    "kategori": "Güvenlik",
+    "soru": "Kendinizi güvende hissetmediğiniz tenha bir ortamdaysanız ilk önceliğiniz ne olmalıdır?",
+    "siklar": [
+      "A) Aydınlık, kalabalık veya güvenli bir işletmeye doğru ilerlemek",
+      "B) Karanlık ara sokaklara sapmak",
+      "C) Telefonu kapatıp beklemek"
+    ],
+    "dogru": "A"
+  },
+  {
+    "kategori": "Genel Acil Durum",
+    "soru": "Türkiye'de ambulans, itfaiye, polis, jandarma ve AFAD birimlerine tek numaradan nasıl ulaşılır?",
+    "siklar": [
+      "A) 110",
+      "B) 155",
+      "C) 112"
+    ],
+    "dogru": "C"
+  },
+  {
+    "kategori": "Genel Acil Durum",
+    "soru": "112 Acil Çağrı Merkezi arandığında operatöre ilk olarak hangi bilgi net şekilde verilmelidir?",
+    "siklar": [
+      "A) Olayın yeri (açık adres/konum) ve olayın ne olduğu",
+      "B) Sadece hava durumu bilgisi",
+      "C) Uzun geçmiş hikayeler"
+    ],
+    "dogru": "A"
+  },
+]
